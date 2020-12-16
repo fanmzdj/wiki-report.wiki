@@ -25,12 +25,8 @@ define(['jquery'], function($) {
 });
 
 ```
-
-### 
-
 ### CMD
-
-```javascript
+```js
 define(function(require, exports, module) {
     var $ = require('jquery');
     var Spinning = require('./spinning');
@@ -38,14 +34,8 @@ define(function(require, exports, module) {
     module.exports = function() {};
 })
 ```
-
-
-
-
-
-CommonJs
-
-```javascript
+### CommonJs
+```js
 // 引入模块
 require("module");
 require("../file.js");
