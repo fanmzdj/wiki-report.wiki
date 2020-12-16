@@ -5,7 +5,7 @@ AMD 是 RequireJS 在推广过程中对模块定义的规范化的产出;
 // 定义模块:
 
 define(function () {
-		return { foo: x => console.log(x) }
+    return { foo: x => console.log(x) }
 });
 
 define("模块名", ["require", "exports", "依赖模块名"], function (require, exports, beta) {
