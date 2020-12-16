@@ -4,15 +4,20 @@ AMD 是 RequireJS 在推广过程中对模块定义的规范化的产出;
 ```javascript
 // 定义模块:
 
+// 无依赖
 define(function () {
-    return { foo: x => console.log(x) }
+    return { doSomething: function() {} }
 });
-
+// 有依赖
+define(["foo", "bar"], function (foo, bar) {
+    return {
+      	doSomething: function() {}
+    }
+});
+// 
 define("模块名", ["require", "exports", "依赖模块名"], function (require, exports, beta) {
-    exports.verb = function() {
-        return beta.verb();
-        // Or:
-        return require("beta").verb();
+    return {
+      	doSomething: function() {}
     }
 });
 
@@ -28,18 +33,18 @@ define(['jquery'], function($) {
 ### CMD
 ```js
 define(function(require, exports, module) {
-    var $ = require('jquery');
-    var Spinning = require('./spinning');
+    var foo = require('foo.js');
+    var bar = require('bar.js');
     exports.doSomething = function() {};
     module.exports = function() {};
-})
+});
 ```
 ### CommonJs
 ```js
 // 引入模块
-require("module");
-require("../file.js");
+require("foo.js");
+require("bar.js");
 // 导出模块
 exports.doSomething = function() {};
-module.exports = someValue;
+module.exports = function() {};
 ```
