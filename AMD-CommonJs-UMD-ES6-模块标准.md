@@ -48,3 +48,11 @@ require("bar.js");
 exports.doSomething = function() {};
 module.exports = function() {};
 ```
+
+
+引用参考：
+
+[【AMD CommonJs UMD ES6 模块标准】](https://github.com/zgfang1993/blog/issues/29)
+
+[【从模块化到认识Babel】](https://www.cnblogs.com/ceceliahappycoding/p/11032103.html)
+
